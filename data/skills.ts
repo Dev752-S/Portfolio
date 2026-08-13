@@ -15,7 +15,7 @@ export const skillCategories: SkillCategory[] = [
   {
     id: "web-development",
     title: "Web Development",
-    description: "Building modern, responsive web applications",
+    description: "Building responsive and modern websites",
     icon: "Globe",
     skills: [
       { name: "HTML", icon: "FileCode" },
@@ -29,8 +29,8 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     id: "cybersecurity",
-    title: "Cybersecurity",
-    description: "Securing applications and infrastructure",
+    title: "Cyber Security",
+    description: "Secure applications and system hardening",
     icon: "Shield",
     skills: [
       { name: "OWASP", icon: "ShieldAlert" },
@@ -42,8 +42,8 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     id: "networking",
-    title: "Networking",
-    description: "Understanding and securing network infrastructure",
+    title: "Network Security",
+    description: "Protecting networks and infrastructures",
     icon: "Network",
     skills: [
       { name: "TCP/IP", icon: "Cable" },
@@ -55,9 +55,21 @@ export const skillCategories: SkillCategory[] = [
     ],
   },
   {
+    id: "pentesting",
+    title: "Penetration Testing",
+    description: "Finding and fixing security flaws",
+    icon: "Terminal",
+    skills: [
+      { name: "Burp Suite", icon: "Bug" },
+      { name: "Nmap", icon: "Radar" },
+      { name: "Metasploit", icon: "Terminal" },
+      { name: "SQLMap", icon: "Database" },
+    ],
+  },
+  {
     id: "programming",
-    title: "Programming",
-    description: "Writing clean, efficient, and secure code",
+    title: "Secure Coding",
+    description: "Writing clean and secure code",
     icon: "Code",
     skills: [
       { name: "Python", icon: "FileCode" },
@@ -68,15 +80,16 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     id: "systems",
-    title: "Systems & Tools",
-    description: "Development and security tooling",
+    title: "Linux & Scripting",
+    description: "Automation and system management",
     icon: "Terminal",
     skills: [
       { name: "Linux", icon: "Terminal" },
       { name: "Git", icon: "GitBranch" },
       { name: "Docker", icon: "Container" },
       { name: "Shell Scripting", icon: "TerminalSquare" },
-      { name: "Burp Suite", icon: "Bug" },
+      { name: "Bash", icon: "Terminal" },
     ],
   },
 ];
+

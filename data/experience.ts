@@ -11,69 +11,59 @@ export interface ExperienceItem {
 
 export const experienceItems: ExperienceItem[] = [
   {
-    id: "btech",
-    type: "education",
-    title: "B.Tech in Computer Science",
-    organization: "University Name",
-    date: "2024 – Present",
+    id: "internship-cyberwolf",
+    type: "internship",
+    title: "Cyber Security Intern",
+    organization: "Cyber Wolf",
+    date: "Jul 2026 – Present",
     description:
-      "Pursuing a Bachelor's degree in Computer Science with a focus on cybersecurity and software engineering. Coursework includes data structures, algorithms, networking, operating systems, and information security.",
-    technologies: ["Python", "Java", "SQL", "Linux"],
-    icon: "GraduationCap",
-  },
-  {
-    id: "hackathon-1",
-    type: "hackathon",
-    title: "Cybersecurity Hackathon",
-    organization: "University CTF Club",
-    date: "2025",
-    description:
-      "Participated in a university-level capture-the-flag competition. Solved challenges in web exploitation, cryptography, and network forensics. Gained practical experience in security testing methodologies.",
-    technologies: ["Python", "Linux", "Wireshark", "Burp Suite"],
-    icon: "Trophy",
-  },
-  {
-    id: "training-1",
-    type: "training",
-    title: "Web Security Fundamentals",
-    organization: "Self-Directed Learning",
-    date: "2024 – Present",
-    description:
-      "Completed extensive self-study in web application security including OWASP Top 10, secure coding practices, and vulnerability assessment. Practiced on legal platforms like TryHackMe and HackTheBox.",
-    technologies: ["OWASP", "Burp Suite", "Nmap", "Python"],
-    icon: "BookOpen",
-  },
-  {
-    id: "project-neurolms",
-    type: "project",
-    title: "NeuroLMS Development",
-    organization: "Personal Project",
-    date: "2025",
-    description:
-      "Designed and built a full-stack learning management system with secure authentication, role-based access control, and modern UI. Applied security best practices throughout the development lifecycle.",
-    technologies: ["Next.js", "TypeScript", "PostgreSQL", "Node.js"],
-    icon: "Code",
-  },
-  {
-    id: "project-wifi",
-    type: "project",
-    title: "WiFi Defender",
-    organization: "Security Research Project",
-    date: "2025",
-    description:
-      "Developed a wireless network security monitoring tool for authorized security assessments. Implemented packet analysis, anomaly detection, and a real-time dashboard.",
-    technologies: ["Python", "Scapy", "Flask", "Linux"],
+      "Performed vulnerability assessments and basic penetration testing on web applications. Analysed security findings, prepared technical reports with remediation recommendations, and worked with OWASP Top 10, network security, and threat analysis.",
+    technologies: ["VAPT", "OWASP Top 10", "Network Security", "Threat Analysis", "Linux"],
     icon: "Shield",
   },
   {
-    id: "training-linux",
-    type: "training",
-    title: "Linux System Administration",
-    organization: "Self-Directed Learning",
-    date: "2024",
+    id: "be-cse",
+    type: "education",
+    title: "B.E. CSE (Cyber Security)",
+    organization: "Tiruvannamalai",
+    date: "Sept 2023 – Present",
     description:
-      "Developed proficiency in Linux system administration, shell scripting, and command-line tools. Set up and managed development and security testing environments.",
-    technologies: ["Linux", "Bash", "Docker", "Git"],
+      "Pursuing Bachelor of Engineering in Computer Science (Cyber Security) with a CGPA of 8.0. Focused on Security Analysis, Threat Detection, Vulnerability Assessment, and secure software development.",
+    technologies: ["Cybersecurity", "Network Security", "VAPT", "Linux", "Python"],
+    icon: "GraduationCap",
+  },
+  {
+    id: "project-p2p-chat",
+    type: "project",
+    title: "Encrypted-P2P-Chat",
+    organization: "Personal Project",
+    date: "2025",
+    description:
+      "Built a full-stack end-to-end encrypted messaging application implementing the Signal Protocol (Double Ratchet + X3DH key exchange) with WebAuthn/passkey authentication, providing forward secrecy and break-in recovery.",
+    technologies: ["Signal Protocol", "Double Ratchet", "X3DH", "WebAuthn", "TypeScript"],
+    icon: "Lock",
+  },
+  {
+    id: "rv-school",
+    type: "education",
+    title: "Higher Secondary (Mathematics & Biology)",
+    organization: "R.V Higher Secondary School, Naripalli",
+    date: "Jun 2016 – Apr 2023",
+    description:
+      "Completed Higher Secondary Education focusing on Mathematics & Biology. Relevant subjects included Calculus, Algebra, Statistics, and Biology with a strong foundation in advanced problem-solving.",
+    technologies: ["Calculus", "Algebra", "Statistics", "Biology"],
+    icon: "BookOpen",
+  },
+  {
+    id: "training-web-sec",
+    type: "training",
+    title: "Vulnerability Assessment & Web Security",
+    organization: "Practical Learning & Security Tools",
+    date: "2024 – Present",
+    description:
+      "Extensive practical study in vulnerability assessment, web application security (VAPT), network security monitoring, and incident investigation.",
+    technologies: ["OWASP Top 10", "Burp Suite", "Nmap", "Wireshark", "Linux"],
     icon: "Terminal",
   },
 ];
+

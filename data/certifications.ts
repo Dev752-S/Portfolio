@@ -11,27 +11,20 @@ export interface Certification {
 
 export const certifications: Certification[] = [
   {
-    id: "cert-1",
-    name: "CompTIA Security+",
-    issuer: "CompTIA",
-    date: "In Progress",
-    icon: "ShieldCheck",
-    status: "in-progress",
-  },
-  {
-    id: "cert-2",
-    name: "Certified Ethical Hacker (CEH)",
-    issuer: "EC-Council",
-    date: "Planned",
-    icon: "Shield",
-    status: "planned",
-  },
-  {
-    id: "cert-3",
-    name: "Google Cybersecurity Certificate",
-    issuer: "Google",
-    date: "Planned",
+    id: "gcp-cert",
+    name: "Google Cloud Platform (GCP)",
+    issuer: "Google Cloud",
+    date: "Completed",
     icon: "Award",
-    status: "planned",
+    status: "completed",
+  },
+  {
+    id: "uiux-cert",
+    name: "UI/UX Design Certificate",
+    issuer: "Design & UX Certification",
+    date: "Completed",
+    icon: "ShieldCheck",
+    status: "completed",
   },
 ];
+

@@ -23,6 +23,46 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "encrypted-p2p-chat",
+    title: "Encrypted-P2P-Chat",
+    description:
+      "End-to-end encrypted messaging app implementing the Signal Protocol (Double Ratchet + X3DH) with WebAuthn/passkey authentication.",
+    longDescription:
+      "Encrypted-P2P-Chat is a full-stack end-to-end encrypted messaging application implementing the Signal Protocol (Double Ratchet + X3DH key exchange) with WebAuthn/passkey authentication, providing forward secrecy and break-in recovery with out-of-order message handling.",
+    category: "cybersecurity",
+    featured: true,
+    technologies: [
+      "Signal Protocol",
+      "Double Ratchet",
+      "X3DH",
+      "WebAuthn",
+      "TypeScript",
+      "Node.js",
+      "React",
+    ],
+    githubUrl: "https://github.com/Dev752-S/Encrypted-P2P-Chat",
+    imageUrl: "/images/projects/neuro-lms.png",
+    caseStudy: {
+      overview:
+        "An end-to-end encrypted messaging application implementing modern cryptographic protocols for ultra-secure peer-to-peer communication.",
+      problem:
+        "Standard messaging platforms often rely on server-side decryption or weak session keys vulnerable to man-in-the-middle attacks and key compromise.",
+      solution:
+        "Implemented the Signal Protocol with Double Ratchet algorithm and X3DH key exchange combined with WebAuthn/passkey biometric authentication.",
+      architecture:
+        "Client-side zero-knowledge encryption with out-of-order message reordering, ephemeral session keys, and WebAuthn hardware security.",
+      securityConsiderations:
+        "Forward secrecy, break-in recovery, zero server knowledge of plaintext payload, hardware token passkey protection.",
+      challenges:
+        "Handling out-of-order message arrival over async WebSocket connections while maintaining Double Ratchet state coherence.",
+      results:
+        "Delivered a resilient P2P messaging engine with cryptographic proof of forward secrecy and biometric hardware authentication.",
+      lessonsLearned:
+        "Cryptographic state machine design requires robust handling of dropped or re-ordered packets to guarantee unbroken session ratcheting.",
+    },
+  },
+
+  {
     slug: "neuro-lms",
     title: "NeuroLMS",
     description:
@@ -39,7 +79,7 @@ export const projects: Project[] = [
       "Tailwind CSS",
       "PostgreSQL",
     ],
-    githubUrl: "https://github.com/dev/neuro-lms",
+    githubUrl: "https://github.com/sdhevatamil/neuro-lms",
     imageUrl: "/images/projects/neuro-lms.png",
     caseStudy: {
       overview:
@@ -70,7 +110,7 @@ export const projects: Project[] = [
     category: "cybersecurity",
     featured: true,
     technologies: ["Python", "Scapy", "Flask", "JavaScript", "Linux", "Wireshark"],
-    githubUrl: "https://github.com/dev/wifi-defender",
+    githubUrl: "https://github.com/sdhevatamil/wifi-defender",
     imageUrl: "/images/projects/wifi-defender.png",
     caseStudy: {
       overview:
@@ -92,7 +132,7 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "dev-portfolio",
+    slug: "sdhevatamil-portfolio",
     title: "Developer Portfolio",
     description:
       "This portfolio website — built with security-first architecture, editorial design, and modern web technologies.",
@@ -107,8 +147,8 @@ export const projects: Project[] = [
       "Tailwind CSS",
       "Framer Motion",
     ],
-    githubUrl: "https://github.com/dev/portfolio",
-    liveUrl: "https://dev.example.com",
+    githubUrl: "https://github.com/sdhevatamil/portfolio",
+    liveUrl: "https://sdhevatamil.example.com",
     imageUrl: "/images/projects/portfolio.png",
     caseStudy: {
       overview:
@@ -145,7 +185,7 @@ export const projects: Project[] = [
       "Crypto API",
       "TypeScript",
     ],
-    githubUrl: "https://github.com/dev/secure-chat",
+    githubUrl: "https://github.com/sdhevatamil/secure-chat",
     imageUrl: "/images/projects/secure-chat.png",
     caseStudy: {
       overview:
@@ -176,7 +216,7 @@ export const projects: Project[] = [
     category: "cybersecurity",
     featured: false,
     technologies: ["Python", "Nmap", "Scapy", "Linux", "Shell Scripting"],
-    githubUrl: "https://github.com/dev/network-scanner",
+    githubUrl: "https://github.com/sdhevatamil/network-scanner",
     imageUrl: "/images/projects/network-scanner.png",
     caseStudy: {
       overview:
